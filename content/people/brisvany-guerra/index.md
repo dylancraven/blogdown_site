@@ -14,7 +14,7 @@ My research seeks to understand the processes that drive the recovery of fire-af
 I am interested in integrating ecological and social perspectives into landscape planning and restoration, and 
 have worked previously in the Amazon and in Mediterranean landscapes.  
 
-Supervisado en colaboración con [Dr. César González Lagos](https://orcid.org/0000-0001-5679-4610) 
+My co-supervisor is [Juan E. Carvajal Cogollo](https://orcid.org/0000-0002-4542-6967) 
 
 Research interests  
 - Post-fire recovery
