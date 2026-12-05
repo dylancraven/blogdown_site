@@ -6,8 +6,7 @@ description: "Understanding how biodiversity shapes and responds to global chang
 We study how biodiversity varies across space and time, how it responds to global change,
 and how these dynamics shape ecosystem resilience. We are based in the [Department 
 of Ecosystems and the Environment](https://agronomia.uc.cl/facultad/departamentos/ecosistemas-y-medio-ambiente/)
-at the [Pontificia Universidad Católica de Chile](https://www.uc.cl/), and collaborate with  
-the [Data Observatory Foundation](https://www.dataobservatory.net/).
+at the [Pontificia Universidad Católica de Chile](https://www.uc.cl/), and collaborate with the [Data Observatory Foundation](https://www.dataobservatory.net/).  
 
 [Research](/research) | [Publications](/publications) | [People](/people)
 
